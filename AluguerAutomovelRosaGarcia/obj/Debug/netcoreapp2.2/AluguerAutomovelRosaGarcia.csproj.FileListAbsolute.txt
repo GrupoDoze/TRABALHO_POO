@@ -1,0 +1,11 @@
+C:\Users\ismae\source\repos\AluguerAutomovelRosaGarcia\AluguerAutomovelRosaGarcia\bin\Debug\netcoreapp2.2\AluguerAutomovelRosaGarcia.deps.json
+C:\Users\ismae\source\repos\AluguerAutomovelRosaGarcia\AluguerAutomovelRosaGarcia\bin\Debug\netcoreapp2.2\AluguerAutomovelRosaGarcia.runtimeconfig.json
+C:\Users\ismae\source\repos\AluguerAutomovelRosaGarcia\AluguerAutomovelRosaGarcia\bin\Debug\netcoreapp2.2\AluguerAutomovelRosaGarcia.runtimeconfig.dev.json
+C:\Users\ismae\source\repos\AluguerAutomovelRosaGarcia\AluguerAutomovelRosaGarcia\bin\Debug\netcoreapp2.2\AluguerAutomovelRosaGarcia.dll
+C:\Users\ismae\source\repos\AluguerAutomovelRosaGarcia\AluguerAutomovelRosaGarcia\bin\Debug\netcoreapp2.2\AluguerAutomovelRosaGarcia.pdb
+C:\Users\ismae\source\repos\AluguerAutomovelRosaGarcia\AluguerAutomovelRosaGarcia\obj\Debug\netcoreapp2.2\AluguerAutomovelRosaGarcia.csprojAssemblyReference.cache
+C:\Users\ismae\source\repos\AluguerAutomovelRosaGarcia\AluguerAutomovelRosaGarcia\obj\Debug\netcoreapp2.2\AluguerAutomovelRosaGarcia.csproj.CoreCompileInputs.cache
+C:\Users\ismae\source\repos\AluguerAutomovelRosaGarcia\AluguerAutomovelRosaGarcia\obj\Debug\netcoreapp2.2\AluguerAutomovelRosaGarcia.AssemblyInfoInputs.cache
+C:\Users\ismae\source\repos\AluguerAutomovelRosaGarcia\AluguerAutomovelRosaGarcia\obj\Debug\netcoreapp2.2\AluguerAutomovelRosaGarcia.AssemblyInfo.cs
+C:\Users\ismae\source\repos\AluguerAutomovelRosaGarcia\AluguerAutomovelRosaGarcia\obj\Debug\netcoreapp2.2\AluguerAutomovelRosaGarcia.dll
+C:\Users\ismae\source\repos\AluguerAutomovelRosaGarcia\AluguerAutomovelRosaGarcia\obj\Debug\netcoreapp2.2\AluguerAutomovelRosaGarcia.pdb
